@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Sederhana</title>
+    <link rel="stylesheet" href="sytle.css" />
+  </head>
+  <body>
+    <div class="login-card">
+      <h1>Login</h1>
+      <p>Masuk untuk melanjutkan</p>
+
+      <form id="loginForm">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Masukkan username"
+          required
+        />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Masukkan password"
+          required
+        />
+
+        <button type="submit">Masuk</button>
+      </form>
+
+      <p id="message" class="message"></p>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
